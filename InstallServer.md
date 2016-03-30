@@ -2,11 +2,11 @@
 
 ![tsvn_logo.png](tsvn_logo.png)
 
-<a href='Hidden comment: 
+<!--
 * You will need [http://tortoisesvn.net/downloads.html TortoiseSVN] to download, install, and update Ch1ckensCoop. Make sure that you install the version that is appropriate for your OS.
 
 * After installing TortoiseSVN and rebooting your computer, create a folder (let"s call it AlienSwarmServer) on a drive that has at least 3 GB of free space.
-'></a>
+-->
 
   * You will need [TortoiseSVN](http://tortoisesvn.net/downloads.html) and [SteamCMD](http://media.steampowered.com/installer/steamcmd.zip) to download, TortoiseSVN install, unzip steamcmd.zip and update Ch1ckensCoop. Make sure that you install the version that is appropriate for your OS.
 
@@ -18,11 +18,11 @@
 
   * After the checkout is complete, click OK again.
 
-<a href='Hidden comment: 
+<!--
 * Double click on the "Install Base Server" batch file.
 
 * After HLDSUpdateTool has completed installing the base server, right click on the AlienSwarmServer folder and click "TortoiseSVN>Revert..."
-'></a>
+-->
 
   * Double click steamcmd.exe in the unziped folder, SteamCMD will automatically update and enter you in to a Steam> prompt.
 
