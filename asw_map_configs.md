@@ -1,0 +1,11 @@
+# Description
+
+Allows custom config files for each map.
+
+To use, create the folder `swarm/cfg/asw_mapconfigs/`. Then create a cfg file for the name of the map you would like to configure. For example, `asi-jac1-landingbay_01.cfg`. You can now place any custom settings for that map in this cfg file.
+
+**NOTE:** It is recommended to place your settings in a file `swarm/cfg/asw_mapconfigs/custom/<mapname>.cfg`. Otherwise, your settings will be overwritten in an update.
+
+| **Revision Added** | **Default** | **[Flags](CvarFlags)** | **[Parameter Type](ParamType)** |
+|:-------------------|:------------|:--------------------------|:-----------------------------------|
+| [r288](https://code.google.com/p/ch1ckenscoop/source/detail?r=288) | `1`         | [FCVAR\_NONE](FCVAR_NONE) | [Bool](Bool)                    |

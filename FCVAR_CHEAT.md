@@ -1,0 +1,1 @@
+A cvar that has this flag requires [sv\_cheats](sv_cheats) 1 or [sm\_cvar](sm_cvar) to change.
